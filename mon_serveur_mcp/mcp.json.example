@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mon-serveur": {
+      "command": "py",
+      "args": ["C:\\Users\\Lucas\\mon_serveur_mcp\\server.py"]
+    }
+  }
+}
